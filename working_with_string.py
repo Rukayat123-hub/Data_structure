@@ -41,4 +41,22 @@ a ="This is my bag"
 b =",is under the table"
 print(a +" " + b)   #This is my bag is under the table
 
+word = "Hi!"
+print(word * 3) #  Hi! Hi! Hi!
+word = "Haa!"
+print(word *5) # Haa! Haa! Haa! Haa! Haa!
+
+
+text = "python programming"
+print("python" in text)  # true
+print("java"not in text) # true
+print("css" in text) # false
+
+text ="Hello World"
+print(text.find("o")) # 4
+print(text.rfind("o")) # 7
+print(text.find("l")) # 2
+print(text.rfind("l")) # 3
+print(text.rfind("l")) # 9
+
 
