@@ -86,12 +86,6 @@ print(nested_list)       # [[1, 2], ['a', 'b']]
 print(nested_list[0][1]) # 2
 
 
-names = ["Ada"]
-names.append("Bola")
-names.append("Chidi")
-print(names)  # ['Ada', 'Bola', 'Chidi']
-
-
 
 
 
