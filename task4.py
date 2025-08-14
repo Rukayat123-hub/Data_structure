@@ -48,3 +48,44 @@ print("\nStudent Scores")
 print("-----------------")
 for i in range(len(names)):
     print(f"{names[i]:<15} — {scores[i]}")
+
+
+# Ask the user to input a word
+word = input("Enter a word: ")
+
+# Print the length of the word
+print("Length of the word:", len(word))
+
+# Check the case type
+if word.isupper():
+    print("The word is in ALL UPPERCASE.")
+elif word.islower():
+    print("The word is in all lowercase.")
+elif word.istitle():
+    print("The word is in Title Case.")
+else:
+    print("The word has mixed case.")
+
+# Reverse the word using slicing
+reversed_word = word[::-1]
+print("Reversed word:", reversed_word)
+
+
+
+#Create a list of five cities
+cities = ["Lagos", "Abuja", "Kano", "Ibadan", "Port Harcourt"]
+
+# Replace the third city with a new one from the user
+new_city = input("Enter a new city to replace the third one: ")
+cities[2] = new_city
+
+# Remove the last city
+cities.pop()
+
+# Add a new city to the beginning of the list
+first_city = input("Enter a new city to add at the beginning: ")
+cities.insert(0, first_city)
+
+# Print the updated list
+print("\nUpdated list of cities:")
+print(cities)
